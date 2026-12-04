@@ -8,7 +8,7 @@ import string
 
 
 def get_current_time():
-       return datetime.now().strftime("%d-%m-%Y %I:%M:%S %p")
+       return datetime.now().strftime("%B %d, %Y %I:%M:%S %p")
 
 def roll_dice():
        return random.randint(1,6)
