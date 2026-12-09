@@ -1,6 +1,6 @@
 
 
-def create_state(user_request, max_steps):
+def create_state(user_request, max_steps = 5):
        return {
               "user_request": user_request,
               "current_step": 0,
