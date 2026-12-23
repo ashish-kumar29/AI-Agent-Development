@@ -78,14 +78,14 @@ def run_manager(task):
                             print("\nMaximum revision reached")
                             break
 
-                     if state["reivew"]:
-                            feedback = state["reivew"].get("feedback","")
+                     if state["review"]:
+                            feedback = state["review"].get("feedback","")
                             state["revision_count"]+=1
                      state["code"]=write_code(state["task"], state["research"], feedback)
                      state["history"].append("coding")
               elif worker_task == "review":
                      state["review"]=review_code(state["task"], state["code"])
-                     state["history"].append("reivew")
+                     state["history"].append("review")
               elif worker_task=="finish":
                      break
               else:
