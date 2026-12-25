@@ -6,6 +6,8 @@ from agents import (
     reviewer
 )
 
+from llm import manager_llm
+
 from tasks import (
     researcher_task,
     coding_task,
@@ -19,6 +21,7 @@ crew = Crew(
     tasks=[
         researcher_task, coding_task, reviewer_task
     ],
-    process=Process.sequential,
+    process=Process.hierarchical,
+    manager_llm=manager_llm,
     verbose=True
 )
